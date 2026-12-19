@@ -4,14 +4,15 @@
 
 # Hazem Elshafey
 
-### AI & Computer Vision Engineer | Robotics & Embedded AI
+### Aspiring AI & Computer Vision Engineer
+**Machine Learning • Computer Vision • Robotics & Embedded AI**
 
-Computer Science student building practical machine-learning and computer-vision projects, with a supporting interest in intelligent robotics and embedded systems.
+Computer Science student focused on building practical AI systems, developing computer-vision applications, and applying intelligent software to real-world engineering problems.
 
 <p>
+  <a href="https://github.com/HBE-2206/AI-Projects"><img src="https://img.shields.io/badge/Explore-Project%20Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Project Portfolio"/></a>
   <a href="mailto:hm2502630@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/hazem-el-shafey-b56405331"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://wa.me/2001552694877"><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
 
 </div>
@@ -20,20 +21,21 @@ Computer Science student building practical machine-learning and computer-vision
 
 ## About Me
 
-- 🎓 Computer Science & Artificial Intelligence student.
-- 🧠 Primary focus: **Machine Learning and Computer Vision**.
-- 🤖 CTO at **OIROV**, contributing to software and control systems for underwater ROVs.
-- 🚀 Founder of **SOBEK Robotics**, exploring AI-powered robotics products.
-- ⚙️ Interested in connecting AI software, electronics, and robotics to solve practical problems.
+- 🎓 Computer Science student with an interest in Artificial Intelligence.
+- 🧠 Focused on **Machine Learning, Deep Learning, and Computer Vision**.
+- 🤖 **CTO at OIROV**, contributing to software and control systems for underwater ROV projects.
+- 🚀 **Founder of SOBEK Robotics**, exploring AI-powered robotics products.
+- 🏆 **2nd Place — 4th Zagazig Hackathon**.
+- 🔧 Interested in taking AI models beyond notebooks and integrating them into practical applications and robotic systems.
 
 ## Technical Skills
 
-### Programming
+**Programming**
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
 </p>
 
-### Machine Learning & Computer Vision
+**Machine Learning & Computer Vision**
 <p>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
   <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
@@ -42,12 +44,12 @@ Computer Science student building practical machine-learning and computer-vision
   <img src="https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge" alt="YOLO"/>
 </p>
 
-### Tools & Platforms
+**Tools & Development**
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,jupyter,git,github" alt="VS Code, Jupyter, Git and GitHub"/>
 </p>
 
-### Robotics & Embedded Systems
+**Robotics & Embedded Systems**
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" alt="Arduino and Raspberry Pi"/>
   <img src="https://img.shields.io/badge/ESP32-Embedded%20Systems-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
@@ -56,31 +58,27 @@ Computer Science student building practical machine-learning and computer-vision
 
 ## Featured Projects
 
-| Project | Focus |
+| Project | Area |
 |---|---|
-| [Fish Detection — YOLOv5](https://github.com/HBE-2206/fish-detection-yolov5) | Computer Vision and object detection |
-| [Predictive Maintenance System](https://github.com/HBE-2206/Predictive-Maintenance-System) | Machine learning for industrial failure prediction |
-| [AI Projects Portfolio](https://github.com/HBE-2206/AI-Projects) | 19 practical Machine Learning projects |
-| [Sentiment Analysis](https://github.com/HBE-2206/sentiment-analysis-deep-learning) | NLP with a Bidirectional LSTM |
-| [ESP32 Thruster Control](https://github.com/HBE-2206/ESP32-based-Thruster-Control-with-Failsafe-Soft-Start) | Joystick movement-logic simulation for robotics |
-| [OIROV Software Training](https://github.com/HBE-2206/OIROV-Software-Training) | Software learning and robotics training materials |
-
-## Achievement
-
-- 🏆 **2nd Place — 4th Zagazig Hackathon**
+| [AI & Engineering Projects Portfolio](https://github.com/HBE-2206/AI-Projects) | Central portfolio across ML, DL, CV, and robotics |
+| [Fish Detection — YOLOv5](https://github.com/HBE-2206/fish-detection-yolov5) | Computer Vision / Object Detection |
+| [Predictive Maintenance System](https://github.com/HBE-2206/Predictive-Maintenance-System) | Applied Machine Learning |
+| [Sentiment Analysis — BiLSTM](https://github.com/HBE-2206/sentiment-analysis-deep-learning) | Deep Learning / NLP |
+| [OIROV Software Training](https://github.com/HBE-2206/OIROV-Software-Training) | Robotics / Embedded Software |
+| [ESP32 Thruster Control](https://github.com/HBE-2206/ESP32-based-Thruster-Control-with-Failsafe-Soft-Start) | Embedded Control Simulation |
 
 ## Current Focus
 
 - Strengthening Machine Learning and Computer Vision fundamentals.
-- Building reproducible AI projects with clear evaluation and documentation.
-- Exploring object detection and practical computer-vision workflows.
-- Applying software and embedded-control concepts to robotics systems.
+- Developing reproducible projects with clear evaluation and documentation.
+- Improving practical skills in object detection and image processing.
+- Connecting AI software with robotics and embedded systems.
 
 ## Connect
 
-- Email: [hm2502630@gmail.com](mailto:hm2502630@gmail.com)
-- LinkedIn: [Hazem Elshafey](https://www.linkedin.com/in/hazem-el-shafey-b56405331)
-- GitHub: [@HBE-2206](https://github.com/HBE-2206)
+- **Email:** [hm2502630@gmail.com](mailto:hm2502630@gmail.com)
+- **LinkedIn:** [Hazem Elshafey](https://www.linkedin.com/in/hazem-el-shafey-b56405331)
+- **GitHub:** [@HBE-2206](https://github.com/HBE-2206)
 
 <div align="center">
 
