@@ -4,9 +4,9 @@
 
 # Hazem Elshafey
 
-### AI & Machine Learning | Computer Vision | Robotics
+### AI & Computer Vision Engineer | Robotics & Embedded AI
 
-Computer Science student focused on building practical AI systems and intelligent robotics applications.
+Computer Science student building practical machine-learning and computer-vision projects, with a supporting interest in intelligent robotics and embedded systems.
 
 <p>
   <a href="mailto:hm2502630@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -21,10 +21,10 @@ Computer Science student focused on building practical AI systems and intelligen
 ## About Me
 
 - 🎓 Computer Science & Artificial Intelligence student.
-- 🤖 CTO at **OIROV**, working with software and control systems for underwater ROVs.
+- 🧠 Primary focus: **Machine Learning and Computer Vision**.
+- 🤖 CTO at **OIROV**, contributing to software and control systems for underwater ROVs.
 - 🚀 Founder of **SOBEK Robotics**, exploring AI-powered robotics products.
-- 🧠 Focus areas: Machine Learning, Computer Vision, and applied AI.
-- ⚙️ Interested in connecting software, electronics, and robotics to solve real-world problems.
+- ⚙️ Interested in connecting AI software, electronics, and robotics to solve practical problems.
 
 ## Technical Skills
 
@@ -33,12 +33,13 @@ Computer Science student focused on building practical AI systems and intelligen
   <img src="https://skillicons.dev/icons?i=python,cpp" alt="Python and C++"/>
 </p>
 
-### Machine Learning & Data
+### Machine Learning & Computer Vision
 <p>
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
   <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/YOLO-Object%20Detection-111F68?style=for-the-badge" alt="YOLO"/>
 </p>
 
 ### Tools & Platforms
@@ -57,19 +58,23 @@ Computer Science student focused on building practical AI systems and intelligen
 
 | Project | Focus |
 |---|---|
-| [AI Projects Portfolio](https://github.com/HBE-2206/AI-Projects) | Collection of 19 Machine Learning projects |
-| [Predictive Maintenance System](https://github.com/HBE-2206/Predictive-Maintenance-System) | Predictive maintenance using Machine Learning |
 | [Fish Detection — YOLOv5](https://github.com/HBE-2206/fish-detection-yolov5) | Computer Vision and object detection |
-| [Sentiment Analysis](https://github.com/HBE-2206/sentiment-analysis-deep-learning) | Deep Learning for text sentiment analysis |
-| [ESP32 Thruster Control](https://github.com/HBE-2206/ESP32-based-Thruster-Control-with-Failsafe-Soft-Start) | Embedded motor control and failsafe concepts |
-| [Titanic Survival Prediction](https://github.com/HBE-2206/titanic-survival-prediction-ml) | Classification and model evaluation |
+| [Predictive Maintenance System](https://github.com/HBE-2206/Predictive-Maintenance-System) | Machine learning for industrial failure prediction |
+| [AI Projects Portfolio](https://github.com/HBE-2206/AI-Projects) | 19 practical Machine Learning projects |
+| [Sentiment Analysis](https://github.com/HBE-2206/sentiment-analysis-deep-learning) | NLP with a Bidirectional LSTM |
+| [ESP32 Thruster Control](https://github.com/HBE-2206/ESP32-based-Thruster-Control-with-Failsafe-Soft-Start) | Joystick movement-logic simulation for robotics |
+| [OIROV Software Training](https://github.com/HBE-2206/OIROV-Software-Training) | Software learning and robotics training materials |
+
+## Achievement
+
+- 🏆 **2nd Place — 4th Zagazig Hackathon**
 
 ## Current Focus
 
-- Developing stronger Machine Learning foundations and project workflows.
-- Practicing Computer Vision and model evaluation.
-- Building reliable embedded control systems for robotics.
-- Improving code quality, documentation, and reproducibility.
+- Strengthening Machine Learning and Computer Vision fundamentals.
+- Building reproducible AI projects with clear evaluation and documentation.
+- Exploring object detection and practical computer-vision workflows.
+- Applying software and embedded-control concepts to robotics systems.
 
 ## Connect
 
